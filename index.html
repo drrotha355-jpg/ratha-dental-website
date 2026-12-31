@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>គ្លីនិកធ្មេញ រដ្ឋា — Ratha Dental Clinic | ទួលសង្កែ ភ្នំពេញ</title>
-  <meta name="description" content="គ្លីនិកធ្មេញ រដ្ឋា (Ratha Dental Clinic) ទួលសង្កែ ភ្នំពេញ — សម្អាតធ្មេញ ប៉ះធ្មេញ ស្រោប Zirconia/E.max ពត់ធ្មេញ ដាំបង្គោលធ្មេញ និងថត X-Ray។ តម្លៃច្បាស់លាស់ និងកក់ម៉ោង 24/7 តាម Telegram Bot។" />
+  <meta name="description" content="គ្លីនិកធ្មេញ រដ្ឋា (Ratha Dental Clinic) ទួលសង្កែ ភ្នំពេញ — សម្អាតធ្មេញ ប៉ះធ្មេញ ស្រោប Zirconia/E.max ពត់ធ្មេញ ដាំបង្គោលធ្មេញ និងថត X-Ray។ ពិគ្រោះយោបល់ឥតគិតថ្លៃ និងកក់ម៉ោង 24/7 តាម Telegram Bot។" />
   <meta property="og:title" content="គ្លីនិកធ្មេញ រដ្ឋា — Ratha Dental Clinic" />
   <meta property="og:description" content="ថែទាំសុខភាពមាត់ធ្មេញ និងស្នាមញញឹមស្រស់ស្អាតដោយទន្តបណ្ឌិតជំនាញ • បើកជារៀងរាល់ថ្ងៃ 08:00 ព្រឹក – 08:00 ល្ងាច" />
   <meta property="og:image" content="assets/hero-dental.jpg" />
@@ -19,7 +19,6 @@
       --primary-soft: #f0fdfa;
       --accent: #0284c7;
       --gold: #d97706;
-      --danger: #dc2626;
       --bg: #f8fafc;
       --surface: #ffffff;
       --text: #0f172a;
@@ -54,7 +53,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.90);
+      background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(226, 232, 240, 0.9);
     }
@@ -62,29 +61,30 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       height: 76px;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 12px;
+      flex-shrink: 0;
     }
     .brand img {
-      width: 48px;
-      height: 48px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid var(--primary-light);
     }
-    .brand-km { font-size: 1.08rem; font-weight: 800; color: var(--primary); line-height: 1.25; }
-    .brand-en { font-size: 0.72rem; font-weight: 800; color: var(--accent); letter-spacing: 0.8px; }
+    .brand-km { font-size: 1.05rem; font-weight: 800; color: var(--primary); line-height: 1.25; }
+    .brand-en { font-size: 0.7rem; font-weight: 800; color: var(--accent); letter-spacing: 0.8px; }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
-      font-size: 0.92rem;
+      gap: 18px;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--muted);
     }
@@ -116,6 +116,44 @@
     .lang-pill button.active {
       background: var(--primary);
       color: #ffffff;
+    }
+
+    /* Mobile Hamburger Button & Drawer */
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 1.35rem;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+    .mobile-drawer {
+      display: none;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px 20px;
+      box-shadow: 0 14px 28px rgba(15, 23, 42, 0.10);
+    }
+    .mobile-drawer.open { display: block; }
+    .mobile-drawer a.m-link {
+      display: block;
+      padding: 11px 8px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .mobile-drawer a.m-link:hover { color: var(--primary); }
+    .mobile-drawer-ctas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
     }
 
     /* Buttons */
@@ -212,12 +250,10 @@
       padding: 14px 16px;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
     }
-    .h-stat strong { display: block; font-size: 1.35rem; font-weight: 800; color: var(--primary); }
+    .h-stat strong { display: block; font-size: 1.32rem; font-weight: 800; color: var(--primary); }
     .h-stat span { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
 
-    .hero-visual {
-      position: relative;
-    }
+    .hero-visual { position: relative; }
     .hero-img-card {
       border-radius: 24px;
       overflow: hidden;
@@ -252,7 +288,7 @@
     section { padding: 68px 0; }
     .sec-head {
       text-align: center;
-      max-width: 680px;
+      max-width: 700px;
       margin: 0 auto 38px;
     }
     .sec-tag {
@@ -338,81 +374,162 @@
     .spec-card h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
     .spec-card p { font-size: 0.88rem; color: var(--muted); }
 
-    /* Interactive 56-Service Price List */
-    .price-box {
+    /* Meet Our Dentist / Team Section */
+    .team-section { background: #f1f5f9; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    .doc-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 22px;
-      padding: 26px;
+      padding: 28px;
       box-shadow: var(--shadow);
-    }
-    .price-controls {
       display: flex;
-      justify-content: space-between;
+      gap: 24px;
       align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
     }
-    .cat-pills {
+    .doc-avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 22px;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 3px solid #99f6e4;
+      background: linear-gradient(135deg, #f0fdfa 0%, #e0f2fe 100%);
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .doc-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .doc-role {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .doc-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .doc-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      color: #334155;
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    /* Clinic Showcase & Before/After Gallery */
+    .gallery-tabs {
+      display: flex;
+      justify-content: center;
       gap: 8px;
       flex-wrap: wrap;
+      margin-bottom: 26px;
     }
-    .cat-pill {
-      padding: 8px 14px;
+    .g-tab {
+      padding: 8px 16px;
       border-radius: 999px;
       border: 1.5px solid var(--border);
-      background: #f8fafc;
+      background: #ffffff;
       font-family: inherit;
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       font-weight: 700;
       color: var(--muted);
       cursor: pointer;
       transition: all 0.16s ease;
     }
-    .cat-pill.active, .cat-pill:hover {
+    .g-tab.active, .g-tab:hover {
       background: var(--primary);
       border-color: var(--primary);
       color: #ffffff;
     }
-    .price-search {
-      padding: 10px 14px;
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      font-family: inherit;
-      font-size: 0.9rem;
-      min-width: 240px;
-      outline: none;
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
     }
-    .price-search:focus { border-color: var(--primary); }
-
-    .price-table-wrap {
-      max-height: 490px;
-      overflow-y: auto;
+    .g-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
     }
-    table { width: 100%; border-collapse: collapse; }
-    thead th {
-      position: sticky;
-      top: 0;
-      background: #f1f5f9;
-      padding: 12px 14px;
-      text-align: left;
-      font-size: 0.84rem;
+    .g-visual {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #0f766e 0%, #0284c7 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .g-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .g-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 0.76rem;
       font-weight: 800;
-      color: var(--muted);
-      border-bottom: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
     }
-    tbody td {
-      padding: 12px 14px;
-      border-bottom: 1px solid #f1f5f9;
-      font-size: 0.92rem;
+    .ba-split {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
     }
-    tbody tr:hover td { background: #f0fdfa; }
-    .price-usd { font-weight: 800; color: var(--primary); font-size: 1rem; white-space: nowrap; }
-    .price-khr { font-size: 0.78rem; color: var(--muted); display: block; }
+    .ba-half {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      text-align: center;
+      color: #ffffff;
+      gap: 6px;
+    }
+    .ba-before { background: linear-gradient(135deg, #334155 0%, #475569 100%); border-right: 2px solid rgba(255,255,255,0.65); }
+    .ba-after { background: linear-gradient(135deg, #0d9488 0%, #0284c7 100%); }
+    .ba-pill {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.22);
+    }
+    .g-body { padding: 18px 20px; }
+    .g-body h3 { font-size: 1rem; font-weight: 800; margin-bottom: 5px; }
+    .g-body p { font-size: 0.85rem; color: var(--muted); }
 
     /* Booking & Review Section */
     .book-grid {
@@ -452,6 +569,39 @@
       background: #ffffff;
     }
     .form-control:focus { border-color: var(--primary); }
+
+    /* Booking Confirmation Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #ffffff;
+      border-radius: 22px;
+      max-width: 480px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+      border: 1px solid var(--border);
+    }
+    .modal-preview {
+      background: #f8fafc;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 0.88rem;
+      white-space: pre-line;
+      color: #0f172a;
+      margin: 14px 0 18px;
+    }
 
     /* FAQ */
     .faq-list {
@@ -499,12 +649,32 @@
     }
     .map-frame {
       width: 100%;
-      min-height: 360px;
+      min-height: 390px;
       height: 100%;
       border: 0;
       border-radius: 20px;
       box-shadow: var(--shadow);
     }
+    .social-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .social-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #1e293b;
+      transition: all 0.16s ease;
+    }
+    .social-chip:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
     .qr-mini-box {
       display: flex;
       align-items: center;
@@ -529,11 +699,22 @@
     footer {
       background: #0f172a;
       color: #cbd5e1;
-      padding: 36px 0;
+      padding: 38px 0;
       text-align: center;
       font-size: 0.88rem;
     }
     footer strong { color: #ffffff; }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+    .footer-links a { color: #94a3b8; }
+    .footer-links a:hover { color: #5eead4; }
 
     /* Floating Quick Buttons */
     .floating-bar {
@@ -559,11 +740,14 @@
     .float-tg { background: linear-gradient(135deg, #0284c7, #0369a1); }
     .float-call { background: linear-gradient(135deg, #059669, #0f766e); }
 
-    @media (max-width: 920px) {
-      .nav-links { display: none; }
-      .hero-grid, .promo-grid, .spec-grid, .book-grid, .loc-grid { grid-template-columns: 1fr; }
+    @media (max-width: 960px) {
+      .nav-links, .nav-book-desktop { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .hero-grid, .promo-grid, .spec-grid, .team-grid, .gallery-grid, .book-grid, .loc-grid { grid-template-columns: 1fr; }
       .promo-tiers { grid-template-columns: 1fr; }
       .form-grid { grid-template-columns: 1fr; }
+      .doc-card { flex-direction: column; text-align: center; }
+      .doc-tags { justify-content: center; }
       .hero-float { position: static; margin-top: 14px; }
     }
   </style>
@@ -582,10 +766,11 @@
 
       <nav class="nav-links">
         <a href="#services" data-km="សេវាកម្ម" data-en="Services">សេវាកម្ម</a>
+        <a href="#team" data-km="ទន្តបណ្ឌិត" data-en="Dentist">ទន្តបណ្ឌិត</a>
+        <a href="#gallery" data-km="រូបភាពគ្លីនិក" data-en="Gallery">រូបភាពគ្លីនិក</a>
         <a href="#promo" data-km="ប្រូម៉ូសិន" data-en="Promotions">ប្រូម៉ូសិន</a>
         <a href="#book" data-km="កក់ម៉ោង" data-en="Booking">កក់ម៉ោង</a>
-        <a href="#faq" data-km="សំណួរញឹកញាប់" data-en="FAQ">សំណួរញឹកញាប់</a>
-        <a href="#contact" data-km="ទីតាំង & ទំនាក់ទំនង" data-en="Location">ទីតាំង &amp; ទំនាក់ទំនង</a>
+        <a href="#contact" data-km="ទីតាំង" data-en="Location">ទីតាំង</a>
       </nav>
 
       <div class="nav-actions">
@@ -593,7 +778,23 @@
           <button type="button" id="btnKm" class="active" onclick="setSiteLang('km')">ខ្មែរ</button>
           <button type="button" id="btnEn" onclick="setSiteLang('en')">EN</button>
         </div>
-        <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-km="📅 កក់ម៉ោង" data-en="📅 Book Now">📅 កក់ម៉ោង</a>
+        <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-book-desktop" data-km="📅 កក់ម៉ោង" data-en="📅 Book Now">📅 កក់ម៉ោង</a>
+        <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="Menu" onclick="toggleMobileMenu()">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#services" class="m-link" onclick="closeMobileMenu()" data-km="🦷 សេវាកម្មឯកទេស" data-en="🦷 Dental Services">🦷 សេវាកម្មឯកទេស</a>
+      <a href="#team" class="m-link" onclick="closeMobileMenu()" data-km="👨‍⚕️ ទន្តបណ្ឌិត & ក្រុមការងារ" data-en="👨‍⚕️ Meet Our Dentist">👨‍⚕️ ទន្តបណ្ឌិត &amp; ក្រុមការងារ</a>
+      <a href="#gallery" class="m-link" onclick="closeMobileMenu()" data-km="✨ រូបភាពគ្លីនិក & លទ្ធផលព្យាបាល" data-en="✨ Clinic & Smile Gallery">✨ រូបភាពគ្លីនិក &amp; លទ្ធផលព្យាបាល</a>
+      <a href="#promo" class="m-link" onclick="closeMobileMenu()" data-km="🎄 ប្រូម៉ូសិនពិសេស" data-en="🎄 Special Promotions">🎄 ប្រូម៉ូសិនពិសេស</a>
+      <a href="#book" class="m-link" onclick="closeMobileMenu()" data-km="📅 កក់ម៉ោងណាត់ជួប" data-en="📅 Quick Booking">📅 កក់ម៉ោងណាត់ជួប</a>
+      <a href="#faq" class="m-link" onclick="closeMobileMenu()" data-km="❓ សំណួរញឹកញាប់" data-en="❓ FAQ">❓ សំណួរញឹកញាប់</a>
+      <a href="#contact" class="m-link" onclick="closeMobileMenu()" data-km="📍 ទីតាំង & ទំនាក់ទំនង" data-en="📍 Location & Contact">📍 ទីតាំង &amp; ទំនាក់ទំនង</a>
+      <div class="mobile-drawer-ctas">
+        <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-telegram btn-sm">✈️ Telegram Bot</a>
+        <a href="tel:089465168" class="btn btn-primary btn-sm">📞 089 465 168</a>
       </div>
     </div>
   </header>
@@ -604,7 +805,7 @@
       <div>
         <div class="hero-badge" data-km="🦷 គ្លីនិកធ្មេញស្តង់ដារ • ទួលសង្កែ ភ្នំពេញ" data-en="🦷 Modern Dental Care • Toul Sangke, Phnom Penh">🦷 គ្លីនិកធ្មេញស្តង់ដារ • ទួលសង្កែ ភ្នំពេញ</div>
         <h1 data-km="ស្នាមញញឹមស្រស់ស្អាត<br/><span>ចាប់ផ្តើមពីទីនេះ!</span>" data-en="Healthy, Confident Smiles<br/><span>Start Here!</span>">ស្នាមញញឹមស្រស់ស្អាត<br/><span>ចាប់ផ្តើមពីទីនេះ!</span></h1>
-        <p class="lead" data-km="គ្លីនិកធ្មេញ រដ្ឋា ផ្តល់សេវាព្យាបាល និងថែទាំសុខភាពមាត់ធ្មេញដោយទន្តបណ្ឌិតជំនាញ ឧបករណ៍ទំនើប អនាម័យខ្ពស់ និងតម្លៃសមរម្យច្បាស់លាស់។" data-en="Ratha Dental Clinic provides gentle, modern dental care in Phnom Penh with transparent pricing—from teeth cleaning and fillings to Zirconia veneers, braces, and dental implants.">គ្លីនិកធ្មេញ រដ្ឋា ផ្តល់សេវាព្យាបាល និងថែទាំសុខភាពមាត់ធ្មេញដោយទន្តបណ្ឌិតជំនាញ ឧបករណ៍ទំនើប អនាម័យខ្ពស់ និងតម្លៃសមរម្យច្បាស់លាស់។</p>
+        <p class="lead" data-km="គ្លីនិកធ្មេញ រដ្ឋា ផ្តល់សេវាព្យាបាល និងថែទាំសុខភាពមាត់ធ្មេញដោយទន្តបណ្ឌិតជំនាញ ឧបករណ៍ទំនើប អនាម័យខ្ពស់ និងការពិគ្រោះយោបល់ដោយឥតគិតថ្លៃ។" data-en="Ratha Dental Clinic provides gentle, modern dental care in Phnom Penh—from teeth cleaning and fillings to Zirconia veneers, braces, and dental implants, with free consultation.">គ្លីនិកធ្មេញ រដ្ឋា ផ្តល់សេវាព្យាបាល និងថែទាំសុខភាពមាត់ធ្មេញដោយទន្តបណ្ឌិតជំនាញ ឧបករណ៍ទំនើប អនាម័យខ្ពស់ និងការពិគ្រោះយោបល់ដោយឥតគិតថ្លៃ។</p>
 
         <div class="hero-ctas">
           <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-telegram" data-km="✈️ កក់ម៉ោងតាម Telegram Bot" data-en="✈️ Book via Telegram Bot">✈️ កក់ម៉ោងតាម Telegram Bot</a>
@@ -636,7 +837,7 @@
           <span class="dot"></span>
           <div>
             <div style="font-weight:800;font-size:0.92rem;" data-km="បើកបម្រើសេវាកម្មជារៀងរាល់ថ្ងៃ" data-en="Open Daily • Walk-ins Welcome">បើកបម្រើសេវាកម្មជារៀងរាល់ថ្ងៃ</div>
-            <div style="font-size:0.8rem;color:var(--muted);">08:00 AM – 08:00 PM • ទួលសង្កែ ភ្នំពេញ</div>
+            <div style="font-size:0.8rem;color:var(--muted);" data-km="08:00 AM – 08:00 PM • ទួលសង្កែ ភ្នំពេញ" data-en="08:00 AM – 08:00 PM • Toul Sangke, Phnom Penh">08:00 AM – 08:00 PM • ទួលសង្កែ ភ្នំពេញ</div>
           </div>
         </div>
       </div>
@@ -670,7 +871,7 @@
       </div>
 
       <div class="promo-poster-wrap">
-        <img src="assets/promo-xmas-2027.png" alt="Ratha Dental Clinic Holiday Promotion Poster" />
+        <img src="assets/promo-xmas-2027.png?v=2" alt="Ratha Dental Clinic Holiday Promotion Poster" />
       </div>
     </div>
   </section>
@@ -685,32 +886,32 @@
       </div>
 
       <div class="spec-grid">
-        <div class="spec-card" onclick="selectServiceToBook('សម្អាត & ប៉ះធ្មេញ (Cleaning & Filling)')">
+        <div class="spec-card" onclick="selectServiceToBook(0)">
           <div class="spec-ico">🦷</div>
           <h3 data-km="សម្អាត & ប៉ះធ្មេញ" data-en="Cleaning & Fillings">សម្អាត &amp; ប៉ះធ្មេញ</h3>
           <p data-km="កោសកំបោរ ប៉ូលាធ្មេញ ធ្វើធ្មេញស និងប៉ះធ្មេញពណ៌ដូចធ្មេញធម្មជាតិ។" data-en="Ultrasonic scaling, polishing, whitening, and natural tooth-colored composite fillings.">កោសកំបោរ ប៉ូលាធ្មេញ ធ្វើធ្មេញស និងប៉ះធ្មេញពណ៌ដូចធ្មេញធម្មជាតិ។</p>
         </div>
-        <div class="spec-card" onclick="selectServiceToBook('ពត់ធ្មេញ (Orthodontics / Braces)')">
+        <div class="spec-card" onclick="selectServiceToBook(1)">
           <div class="spec-ico">😁</div>
           <h3 data-km="ពត់ធ្មេញ (Orthodontics)" data-en="Braces & Orthodontics">ពត់ធ្មេញ (Orthodontics)</h3>
           <p data-km="ពត់ធ្មេញគ្រប់កម្រិត មានជម្រើសបង់រំលស់ប្រចាំខែ ជាមួយការវិភាគ AI ទំនើប។" data-en="Full orthodontic braces packages with convenient monthly installment options and AI Ceph analysis.">ពត់ធ្មេញគ្រប់កម្រិត មានជម្រើសបង់រំលស់ប្រចាំខែ ជាមួយការវិភាគ AI ទំនើប។</p>
         </div>
-        <div class="spec-card" onclick="selectServiceToBook('ដាំបង្គោលធ្មេញ (Dental Implants)')">
+        <div class="spec-card" onclick="selectServiceToBook(2)">
           <div class="spec-ico">🔩</div>
           <h3 data-km="ដាំបង្គោលធ្មេញ (Implants)" data-en="Dental Implants">ដាំបង្គោលធ្មេញ (Implants)</h3>
           <p data-km="បង្គោលស្តង់ដារអន្តរជាតិ (IZEN, Megagen, Neobiotic, BTI, Global D) រឹងមាំដូចធ្មេញពិត។" data-en="International implant systems (IZEN, Megagen, Neobiotic, BTI, Global D) for permanent tooth replacement.">បង្គោលស្តង់ដារអន្តរជាតិ (IZEN, Megagen, Neobiotic, BTI, Global D) រឹងមាំដូចធ្មេញពិត។</p>
         </div>
-        <div class="spec-card" onclick="selectServiceToBook('ស្រោប Zirconia / E.max & ដោះដាក់')">
+        <div class="spec-card" onclick="selectServiceToBook(3)">
           <div class="spec-ico">👑</div>
           <h3 data-km="ស្រោប Zirconia / E.max & ដោះដាក់" data-en="Crowns, Veneers & Dentures">ស្រោប Zirconia / E.max &amp; ដោះដាក់</h3>
           <p data-km="ស្រោបធ្មេញសេរ៉ាមិច Zirconia, E.max Veneer ស្អាតធម្មជាតិ និងធ្មេញដោះដាក់គ្រប់ប្រភេទ។" data-en="Aesthetic Zirconia crowns, E.max porcelain veneers, and comfortable partial or full dentures.">ស្រោបធ្មេញសេរ៉ាមិច Zirconia, E.max Veneer ស្អាតធម្មជាតិ និងធ្មេញដោះដាក់គ្រប់ប្រភេទ។</p>
         </div>
-        <div class="spec-card" onclick="selectServiceToBook('ព្យាបាលរន្ធឫស & វះកាត់ធ្មេញថ្គាមទាល់')">
+        <div class="spec-card" onclick="selectServiceToBook(4)">
           <div class="spec-ico">🩺</div>
           <h3 data-km="ព្យាបាលរន្ធឫស & វះកាត់ធ្មេញថ្គាមទាល់" data-en="Root Canal & Oral Surgery">ព្យាបាលរន្ធឫស &amp; វះកាត់ធ្មេញថ្គាមទាល់</h3>
           <p data-km="ព្យាបាលរន្ធឫសធ្មេញ និងវះកាត់ដកធ្មេញថ្គាមទាល់ដោយថ្នាំស្ពឹកទំនើប មិនឈឺចាប់។" data-en="Gentle root canal therapy and painless wisdom tooth extractions with modern anesthesia.">ព្យាបាលរន្ធឫសធ្មេញ និងវះកាត់ដកធ្មេញថ្គាមទាល់ដោយថ្នាំស្ពឹកទំនើប មិនឈឺចាប់។</p>
         </div>
-        <div class="spec-card" onclick="selectServiceToBook('ថត X-Ray ឌីជីថល & CBCT')">
+        <div class="spec-card" onclick="selectServiceToBook(5)">
           <div class="spec-ico">📷</div>
           <h3 data-km="ថត X-Ray ឌីជីថល & CBCT" data-en="Digital X-Ray & CBCT">ថត X-Ray ឌីជីថល &amp; CBCT</h3>
           <p data-km="ថតហ្វីលធ្មេញឌីជីថល Panoramic, Ceph និង 3D CBCT ច្បាស់លាស់សម្រាប់ផែនការព្យាបាល។" data-en="High-definition digital X-ray, Panoramic, Cephalometric, and 3D CBCT imaging.">ថតហ្វីលធ្មេញឌីជីថល Panoramic, Ceph និង 3D CBCT ច្បាស់លាស់សម្រាប់ផែនការព្យាបាល។</p>
@@ -719,18 +920,135 @@
     </div>
   </section>
 
+  <!-- Meet Our Dentist & Team -->
+  <section id="team" class="team-section">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag" data-km="ទន្តបណ្ឌិតជំនាញ" data-en="MEET OUR DENTIST">ទន្តបណ្ឌិតជំនាញ</div>
+        <h2 data-km="ថែទាំដោយទន្តបណ្ឌិតមានជំនាញ និងបទពិសោធន៍" data-en="Caring, Experienced Dental Professionals">ថែទាំដោយទន្តបណ្ឌិតមានជំនាញ និងបទពិសោធន៍</h2>
+        <p data-km="យើងផ្តោតលើសុវត្ថិភាព អនាម័យ និងការព្យាបាលថ្នមៗ ដើម្បីឱ្យអ្នកជំងឺគ្រប់វ័យមានអារម្មណ៍កក់ក្តៅ" data-en="We combine clinical precision, modern technology, and a gentle touch for patients of all ages">យើងផ្តោតលើសុវត្ថិភាព អនាម័យ និងការព្យាបាលថ្នមៗ ដើម្បីឱ្យអ្នកជំងឺគ្រប់វ័យមានអារម្មណ៍កក់ក្តៅ</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="doc-card">
+          <div class="doc-avatar">
+            <img src="assets/doctor-ratha.jpg" alt="Dr. Ratha" onerror="this.src='assets/logo.jpg'; this.style.padding='14px'; this.style.objectFit='contain';" />
+          </div>
+          <div>
+            <span class="doc-role" data-km="👨‍⚕️ ទន្តបណ្ឌិតប្រធានគ្លីនិក • Lead Dentist" data-en="👨‍⚕️ Lead Dentist & Founder">👨‍⚕️ ទន្តបណ្ឌិតប្រធានគ្លីនិក • Lead Dentist</span>
+            <h3 style="font-size:1.35rem;font-weight:800;margin-bottom:6px;" data-km="ទន្តបណ្ឌិត រដ្ឋា (Dr. Ratha)" data-en="Dr. Ratha, DDS">ទន្តបណ្ឌិត រដ្ឋា (Dr. Ratha)</h3>
+            <p style="font-size:0.9rem;color:var(--muted);" data-km="ឯកទេសព្យាបាលមាត់ធ្មេញទូទៅ ពត់ធ្មេញដោយបច្ចេកវិទ្យាវិភាគ AI (CephTrace AI) ដាំបង្គោលធ្មេញ និងស្រោបធ្មេញសោភ័ណភាព Zirconia / E.max។ ផ្តល់ការពិគ្រោះយោបល់ដោយយកចិត្តទុកដាក់ និងពន្យល់ច្បាស់លាស់មុនពេលព្យាបាល។" data-en="Specialist in comprehensive dentistry, AI-assisted orthodontics (CephTrace AI), dental implants, and aesthetic Zirconia / E.max restorations. Dedicated to painless care and clear treatment planning.">ឯកទេសព្យាបាលមាត់ធ្មេញទូទៅ ពត់ធ្មេញដោយបច្ចេកវិទ្យាវិភាគ AI (CephTrace AI) ដាំបង្គោលធ្មេញ និងស្រោបធ្មេញសោភ័ណភាព Zirconia / E.max។ ផ្តល់ការពិគ្រោះយោបល់ដោយយកចិត្តទុកដាក់ និងពន្យល់ច្បាស់លាស់មុនពេលព្យាបាល។</p>
+            <div class="doc-tags">
+              <span class="doc-tag" data-km="🦷 ពត់ធ្មេញ & AI Ceph" data-en="🦷 Orthodontics & AI Ceph">🦷 ពត់ធ្មេញ &amp; AI Ceph</span>
+              <span class="doc-tag" data-km="🔩 ដាំបង្គោលធ្មេញ" data-en="🔩 Dental Implants">🔩 ដាំបង្គោលធ្មេញ</span>
+              <span class="doc-tag" data-km="👑 Zirconia / E.max" data-en="👑 Zirconia / E.max">👑 Zirconia / E.max</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <span class="doc-role" data-km="🛡️ ស្តង់ដារគ្លីនិក" data-en="🛡️ Clinic Standards">🛡️ ស្តង់ដារគ្លីនិក</span>
+            <h3 style="font-size:1.18rem;font-weight:800;margin-bottom:10px;" data-km="ស្តង់ដារអនាម័យ & បច្ចេកវិទ្យាទំនើប" data-en="Strict Sterilization & Modern Tech">ស្តង់ដារអនាម័យ &amp; បច្ចេកវិទ្យាទំនើប</h3>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:9px;font-size:0.88rem;color:#334155;">
+              <li data-km="✅ សម្លាប់មេរោគឧបករណ៍គ្រប់ឈុត ១០០% (Autoclave)" data-en="✅ 100% Autoclave Instrument Sterilization">✅ សម្លាប់មេរោគឧបករណ៍គ្រប់ឈុត ១០០% (Autoclave)</li>
+              <li data-km="✅ សហការជាមួយ Zirconium Laboratory ស្តង់ដារ CAD/CAM" data-en="✅ Partnered with Digital CAD/CAM Zirconium Lab">✅ សហការជាមួយ Zirconium Laboratory ស្តង់ដារ CAD/CAM</li>
+              <li data-km="✅ វិភាគឆ្អឹងមុខឌីជីថលដោយ CephTrace AI មុនពត់ធ្មេញ" data-en="✅ Digital CephTrace AI Orthodontic Analysis">✅ វិភាគឆ្អឹងមុខឌីជីថលដោយ CephTrace AI មុនពត់ធ្មេញ</li>
+              <li data-km="✅ រំលឹកម៉ោងណាត់ជួបស្វ័យប្រវត្តិតាម Telegram Bot" data-en="✅ Automated Telegram Appointment Reminders">✅ រំលឹកម៉ោងណាត់ជួបស្វ័យប្រវត្តិតាម Telegram Bot</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-primary btn-sm" style="margin-top:16px;" data-km="📅 ណាត់ជួបពិគ្រោះយោបល់ឥតគិតថ្លៃ" data-en="📅 Book a Free Consultation">📅 ណាត់ជួបពិគ្រោះយោបល់ឥតគិតថ្លៃ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinic Showcase & Before/After Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag" data-km="រូបភាពគ្លីនិក & លទ្ធផលព្យាបាល" data-en="CLINIC & SMILE GALLERY">រូបភាពគ្លីនិក &amp; លទ្ធផលព្យាបាល</div>
+        <h2 data-km="បរិយាកាសគ្លីនិក និងការផ្លាស់ប្តូរស្នាមញញឹម" data-en="Our Clinic & Smile Transformations">បរិយាកាសគ្លីនិក និងការផ្លាស់ប្តូរស្នាមញញឹម</h2>
+        <p data-km="ទស្សនាបរិយាកាសព្យាបាលស្អាតផាសុកភាព និងលទ្ធផលព្យាបាលពិតប្រាកដសម្រាប់អ្នកជំងឺ" data-en="Explore our clean, comfortable treatment environment and smile care results">ទស្សនាបរិយាកាសព្យាបាលស្អាតផាសុកភាព និងលទ្ធផលព្យាបាលពិតប្រាកដសម្រាប់អ្នកជំងឺ</p>
+      </div>
+
+      <div class="gallery-tabs">
+        <button type="button" class="g-tab active" onclick="filterGallery('all', this)" data-km="ទាំងអស់" data-en="All">ទាំងអស់</button>
+        <button type="button" class="g-tab" onclick="filterGallery('clinic', this)" data-km="បន្ទប់ព្យាបាល" data-en="Clinic & Tech">បន្ទប់ព្យាបាល</button>
+        <button type="button" class="g-tab" onclick="filterGallery('smile', this)" data-km="មុន & ក្រោយព្យាបាល" data-en="Before & After">មុន &amp; ក្រោយព្យាបាល</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="g-card" data-cat="clinic">
+          <div class="g-visual">
+            <img src="assets/hero-dental.jpg" alt="Modern Dental Room" />
+            <span class="g-badge" data-km="🏥 បន្ទប់ព្យាបាល" data-en="🏥 Treatment Room">🏥 បន្ទប់ព្យាបាល</span>
+          </div>
+          <div class="g-body">
+            <h3 data-km="បន្ទប់ព្យាបាលទំនើប និងស្ងប់ស្ងាត់" data-en="Modern, Comfortable Treatment Suite">បន្ទប់ព្យាបាលទំនើប និងស្ងប់ស្ងាត់</h3>
+            <p data-km="បំពាក់កៅអីព្យាបាលទំនើប ពន្លឺភ្លឺច្បាស់ និងប្រព័ន្ធសម្លាប់មេរោគស្តង់ដារអន្តរជាតិ។" data-en="Equipped with ergonomic dental chairs, bright surgical lighting, and strict hygiene protocols.">បំពាក់កៅអីព្យាបាលទំនើប ពន្លឺភ្លឺច្បាស់ និងប្រព័ន្ធសម្លាប់មេរោគស្តង់ដារអន្តរជាតិ។</p>
+          </div>
+        </div>
+
+        <div class="g-card" data-cat="smile">
+          <div class="g-visual">
+            <div class="ba-split">
+              <div class="ba-half ba-before">
+                <span class="ba-pill" data-km="មុនព្យាបាល" data-en="BEFORE">មុនព្យាបាល</span>
+                <div style="font-size:2rem;">🦷</div>
+                <div style="font-size:0.78rem;opacity:0.9;" data-km="កំបោរធ្មេញ & ស្នាមប្រឡាក់" data-en="Tartar & Surface Stains">កំបោរធ្មេញ &amp; ស្នាមប្រឡាក់</div>
+              </div>
+              <div class="ba-half ba-after">
+                <span class="ba-pill" data-km="ក្រោយព្យាបាល" data-en="AFTER">ក្រោយព្យាបាល</span>
+                <div style="font-size:2rem;">✨😁</div>
+                <div style="font-size:0.78rem;font-weight:700;" data-km="ធ្មេញសស្អាត & អញ្ចាញមានសុខភាពល្អ" data-en="Bright, Clean & Healthy Gums">ធ្មេញសស្អាត &amp; អញ្ចាញមានសុខភាពល្អ</div>
+              </div>
+            </div>
+            <span class="g-badge" data-km="✨ សម្អាត & ធ្វើធ្មេញស" data-en="✨ Cleaning & Whitening">✨ សម្អាត &amp; ធ្វើធ្មេញស</span>
+          </div>
+          <div class="g-body">
+            <h3 data-km="សម្អាតធ្មេញ Ultrasonic & ប៉ូលា" data-en="Ultrasonic Scaling & Whitening">សម្អាតធ្មេញ Ultrasonic &amp; ប៉ូលា</h3>
+            <p data-km="កម្ចាត់កំបោរធ្មេញ ក្លិនមាត់ និងស្នាមកាហ្វេ/តែ ដោយមិនធ្វើឱ្យស្រៀវធ្មេញ។" data-en="Removes plaque, tartar, and coffee/tea stains gently for an immediately fresher smile.">កម្ចាត់កំបោរធ្មេញ ក្លិនមាត់ និងស្នាមកាហ្វេ/តែ ដោយមិនធ្វើឱ្យស្រៀវធ្មេញ។</p>
+          </div>
+        </div>
+
+        <div class="g-card" data-cat="smile">
+          <div class="g-visual">
+            <div class="ba-split">
+              <div class="ba-half ba-before">
+                <span class="ba-pill" data-km="មុនព្យាបាល" data-en="BEFORE">មុនព្យាបាល</span>
+                <div style="font-size:2rem;">📐</div>
+                <div style="font-size:0.78rem;opacity:0.9;" data-km="ធ្មេញជ្រួស ឬ ប្រហោង" data-en="Crowded / Spaced Teeth">ធ្មេញជ្រួស ឬ ប្រហោង</div>
+              </div>
+              <div class="ba-half ba-after">
+                <span class="ba-pill" data-km="ក្រោយព្យាបាល" data-en="AFTER">ក្រោយព្យាបាល</span>
+                <div style="font-size:2rem;">👑✨</div>
+                <div style="font-size:0.78rem;font-weight:700;" data-km="ត្រង់ជួរស្អាត & ស្រោប Zirconia ធម្មជាតិ" data-en="Aligned Smile & Natural Zirconia">ត្រង់ជួរស្អាត &amp; ស្រោប Zirconia ធម្មជាតិ</div>
+              </div>
+            </div>
+            <span class="g-badge" data-km="👑 ពត់ធ្មេញ & Zirconia" data-en="👑 Braces & Zirconia">👑 ពត់ធ្មេញ &amp; Zirconia</span>
+          </div>
+          <div class="g-body">
+            <h3 data-km="ពត់ធ្មេញ & ស្រោបធ្មេញសោភ័ណភាព" data-en="Orthodontics & Aesthetic Crowns">ពត់ធ្មេញ &amp; ស្រោបធ្មេញសោភ័ណភាព</h3>
+            <p data-km="រៀបចំផែនការព្យាបាលច្បាស់លាស់ដោយ CephTrace AI និងផលិតគ្រាប់ធ្មេញ CAD/CAM។" data-en="Precision orthodontic planning with CephTrace AI and natural CAD/CAM Zirconia & E.max crowns.">រៀបចំផែនការព្យាបាលច្បាស់លាស់ដោយ CephTrace AI និងផលិតគ្រាប់ធ្មេញ CAD/CAM។</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Quick Booking & 5-Star Google Review -->
-  <section id="book">
+  <section id="book" style="background:#f8fafc;">
     <div class="container book-grid">
       <div class="panel">
         <h3 style="font-size:1.35rem;font-weight:800;margin-bottom:6px;" data-km="📅 កក់ម៉ោងណាត់ជួបរហ័ស" data-en="📅 Quick Appointment Request">📅 កក់ម៉ោងណាត់ជួបរហ័ស</h3>
-        <p style="font-size:0.88rem;color:var(--muted);margin-bottom:18px;" data-km="បំពេញព័ត៌មានខាងក្រោម ដើម្បីផ្ញើការកក់ម៉ោងផ្ទាល់ទៅកាន់ Telegram របស់គ្លីនិកភ្លាមៗ" data-en="Fill out the form below to send your appointment request directly to our clinic on Telegram">បំពេញព័ត៌មានខាងក្រោម ដើម្បីផ្ញើការកក់ម៉ោងផ្ទាល់ទៅកាន់ Telegram របស់គ្លីនិកភ្លាមៗ</p>
+        <p style="font-size:0.88rem;color:var(--muted);margin-bottom:18px;" data-km="បំពេញព័ត៌មានខាងក្រោម ដើម្បីបង្កើតសារកក់ម៉ោង និងផ្ញើចូល Telegram របស់គ្លីនិកភ្លាមៗ" data-en="Fill out the form below to generate and send your booking message directly to our clinic on Telegram">បំពេញព័ត៌មានខាងក្រោម ដើម្បីបង្កើតសារកក់ម៉ោង និងផ្ញើចូល Telegram របស់គ្លីនិកភ្លាមៗ</p>
 
         <form onsubmit="submitQuickBooking(event)">
           <div class="form-grid">
             <div class="form-group">
               <label data-km="ឈ្មោះរបស់អ្នក *" data-en="Your Name *">ឈ្មោះរបស់អ្នក *</label>
-              <input type="text" id="bkName" class="form-control" required placeholder="ឧ. សុខ ដារ៉ា" />
+              <input type="text" id="bkName" class="form-control" required placeholder="ឧ. សុខ ដារ៉ា" data-ph-km="ឧ. សុខ ដារ៉ា" data-ph-en="e.g. Sok Dara" />
             </div>
             <div class="form-group">
               <label data-km="លេខទូរស័ព្ទ *" data-en="Phone Number *">លេខទូរស័ព្ទ *</label>
@@ -748,13 +1066,7 @@
             </div>
             <div class="form-group">
               <label data-km="ម៉ោងណាត់ជួប" data-en="Preferred Time">ម៉ោងណាត់ជួប</label>
-              <select id="bkTime" class="form-control">
-                <option value="09:00">09:00 ព្រឹក (AM)</option>
-                <option value="10:30">10:30 ព្រឹក (AM)</option>
-                <option value="14:00">02:00 រសៀល (PM)</option>
-                <option value="16:00">04:00 ល្ងាច (PM)</option>
-                <option value="18:00">06:00 ល្ងាច (PM)</option>
-              </select>
+              <select id="bkTime" class="form-control"></select>
             </div>
           </div>
           <button type="submit" class="btn btn-telegram" style="width:100%;" data-km="✈️ បញ្ជូនការកក់ម៉ោងតាម Telegram" data-en="✈️ Send Booking via Telegram">✈️ បញ្ជូនការកក់ម៉ោងតាម Telegram</button>
@@ -765,10 +1077,10 @@
         <div class="panel" style="background:linear-gradient(135deg,#f0fdfa 0%,#eff6ff 100%);border-color:#99f6e4;">
           <h3 style="font-size:1.2rem;font-weight:800;color:var(--primary);margin-bottom:10px;" data-km="🏆 ហេតុអ្វីគួរជ្រើសរើស គ្លីនិកធ្មេញ រដ្ឋា?" data-en="🏆 Why Choose Ratha Dental Clinic?">🏆 ហេតុអ្វីគួរជ្រើសរើស គ្លីនិកធ្មេញ រដ្ឋា?</h3>
           <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;font-size:0.92rem;color:#1e293b;">
-            <li>✅ <strong>ទន្តបណ្ឌិតជំនាញ និងយកចិត្តទុកដាក់ខ្ពស់</strong> — ពិគ្រោះយោបល់ដោយឥតគិតថ្លៃ</li>
-            <li>✅ <strong>បច្ចេកវិទ្យាទំនើប</strong> — Digital X-Ray, វិភាគឆ្អឹងមុខ AI (CephTrace AI), ស្តង់ដារអនាម័យខ្ពស់</li>
-            <li>✅ <strong>តម្លៃសមរម្យ និងច្បាស់លាស់ ១០០%</strong> — ទទួលបង់ប្រាក់ ABA KHQR, ACLEDA និងបង់រំលស់</li>
-            <li>✅ <strong>Telegram Bot 24/7</strong> — មើលតម្លៃ កក់ម៉ោង និងទទួលសាររំលឹកណាត់ជួបស្វ័យប្រវត្តិ</li>
+            <li data-km="✅ <strong>ទន្តបណ្ឌិតជំនាញ និងយកចិត្តទុកដាក់ខ្ពស់</strong> — ពិគ្រោះយោបល់ដោយឥតគិតថ្លៃ" data-en="✅ <strong>Experienced, Caring Dentists</strong> — Free dental consultation & clear plan">✅ <strong>ទន្តបណ្ឌិតជំនាញ និងយកចិត្តទុកដាក់ខ្ពស់</strong> — ពិគ្រោះយោបល់ដោយឥតគិតថ្លៃ</li>
+            <li data-km="✅ <strong>បច្ចេកវិទ្យាទំនើប</strong> — Digital X-Ray, វិភាគឆ្អឹងមុខ AI (CephTrace AI), ស្តង់ដារអនាម័យខ្ពស់" data-en="✅ <strong>Modern Technology</strong> — Digital X-Ray, CephTrace AI analysis & strict sterilization">✅ <strong>បច្ចេកវិទ្យាទំនើប</strong> — Digital X-Ray, វិភាគឆ្អឹងមុខ AI (CephTrace AI), ស្តង់ដារអនាម័យខ្ពស់</li>
+            <li data-km="✅ <strong>ការទូទាត់ងាយស្រួល</strong> — ទទួលបង់ប្រាក់ ABA KHQR, ACLEDA និងជម្រើសបង់រំលស់" data-en="✅ <strong>Flexible Payment</strong> — Accepts ABA KHQR, ACLEDA QR & monthly installments">✅ <strong>ការទូទាត់ងាយស្រួល</strong> — ទទួលបង់ប្រាក់ ABA KHQR, ACLEDA និងជម្រើសបង់រំលស់</li>
+            <li data-km="✅ <strong>Telegram Bot 24/7</strong> — កក់ម៉ោង និងទទួលសាររំលឹកណាត់ជួបដោយស្វ័យប្រវត្តិ" data-en="✅ <strong>24/7 Telegram Bot</strong> — Instant appointment booking & automatic reminders">✅ <strong>Telegram Bot 24/7</strong> — កក់ម៉ោង និងទទួលសាររំលឹកណាត់ជួបដោយស្វ័យប្រវត្តិ</li>
           </ul>
         </div>
 
@@ -830,9 +1142,9 @@
         <div class="panel">
           <h3 style="font-size:1.2rem;font-weight:800;color:var(--primary);margin-bottom:14px;">គ្លីនិកធ្មេញ រដ្ឋា • RATHA DENTAL CLINIC</h3>
           <div style="display:flex;flex-direction:column;gap:12px;font-size:0.94rem;">
-            <div><strong>📍 អាសយដ្ឋាន៖</strong> ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ រាជធានីភ្នំពេញ</div>
-            <div><strong>📞 ទូរស័ព្ទ៖</strong> <a href="tel:089465168" style="color:var(--primary);font-weight:800;">089 465 168</a> / <a href="tel:093755255" style="color:var(--primary);font-weight:800;">093 755 255</a></div>
-            <div><strong>⏰ ម៉ោងធ្វើការ៖</strong> ចន្ទ – អាទិត្យ៖ 08:00 ព្រឹក – 08:00 ល្ងាច</div>
+            <div data-km="<strong>📍 អាសយដ្ឋាន៖</strong> ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ រាជធានីភ្នំពេញ" data-en="<strong>📍 Address:</strong> House #90, Street 355, Toul Sangke, Russey Keo, Phnom Penh"><strong>📍 អាសយដ្ឋាន៖</strong> ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ រាជធានីភ្នំពេញ</div>
+            <div><strong data-km="📞 ទូរស័ព្ទ៖" data-en="📞 Phone:">📞 ទូរស័ព្ទ៖</strong> <a href="tel:089465168" style="color:var(--primary);font-weight:800;">089 465 168</a> / <a href="tel:093755255" style="color:var(--primary);font-weight:800;">093 755 255</a></div>
+            <div data-km="<strong>⏰ ម៉ោងធ្វើការ៖</strong> ចន្ទ – អាទិត្យ៖ 08:00 ព្រឹក – 08:00 ល្ងាច" data-en="<strong>⏰ Hours:</strong> Mon – Sun: 08:00 AM – 08:00 PM"><strong>⏰ ម៉ោងធ្វើការ៖</strong> ចន្ទ – អាទិត្យ៖ 08:00 ព្រឹក – 08:00 ល្ងាច</div>
           </div>
 
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
@@ -840,11 +1152,18 @@
             <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-telegram btn-sm">✈️ @RathaDentalClinic_bot</a>
           </div>
 
+          <div class="social-row">
+            <a href="https://www.facebook.com/search/top?q=Ratha%20Dental%20Clinic" target="_blank" rel="noopener" class="social-chip">📘 Facebook</a>
+            <a href="https://www.tiktok.com/search?q=Ratha%20Dental%20Clinic" target="_blank" rel="noopener" class="social-chip">🎵 TikTok</a>
+            <a href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="social-chip">✈️ Telegram</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=11.59031,104.8978" target="_blank" rel="noopener" class="social-chip">📍 Google Maps</a>
+          </div>
+
           <div class="qr-mini-box">
             <img src="assets/telegram-bot-qr.png" alt="Telegram Bot QR" />
             <div>
               <div style="font-weight:800;color:#0369a1;font-size:0.94rem;" data-km="ស្កេន QR ភ្ជាប់ Telegram Bot" data-en="Scan QR for Telegram Bot">ស្កេន QR ភ្ជាប់ Telegram Bot</div>
-              <div style="font-size:0.82rem;color:var(--muted);margin-top:3px;" data-km="មើលតម្លៃ កក់ម៉ោង និងទទួលសាររំលឹកណាត់ជួប 24/7" data-en="Live prices, instant booking & auto reminders 24/7">មើលតម្លៃ កក់ម៉ោង និងទទួលសាររំលឹកណាត់ជួប 24/7</div>
+              <div style="font-size:0.82rem;color:var(--muted);margin-top:3px;" data-km="កក់ម៉ោងណាត់ជួប និងទទួលសាររំលឹកស្វ័យប្រវត្តិ 24/7" data-en="Instant appointment booking & auto reminders 24/7">កក់ម៉ោងណាត់ជួប និងទទួលសាររំលឹកស្វ័យប្រវត្តិ 24/7</div>
             </div>
           </div>
         </div>
@@ -862,10 +1181,37 @@
 
   <footer>
     <div class="container">
-      <div><strong>គ្លីនិកធ្មេញ រដ្ឋា (Ratha Dental Clinic)</strong> • ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ ភ្នំពេញ</div>
+      <div data-km="<strong>គ្លីនិកធ្មេញ រដ្ឋា (Ratha Dental Clinic)</strong> • ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ ភ្នំពេញ" data-en="<strong>Ratha Dental Clinic</strong> • House #90, Street 355, Toul Sangke, Russey Keo, Phnom Penh"><strong>គ្លីនិកធ្មេញ រដ្ឋា (Ratha Dental Clinic)</strong> • ផ្ទះលេខ ៩០ ផ្លូវ ៣៥៥ ទួលសង្កែ ឬស្សីកែវ ភ្នំពេញ</div>
       <div style="margin-top:6px;opacity:0.8;">📞 089 465 168 / 093 755 255 • ✈️ @RathaDentalClinic_bot • © <span id="yr"></span> All Rights Reserved</div>
+      <div class="footer-links">
+        <a href="#services" data-km="សេវាកម្ម" data-en="Services">សេវាកម្ម</a>
+        <a href="#team" data-km="ទន្តបណ្ឌិត" data-en="Dentist">ទន្តបណ្ឌិត</a>
+        <a href="#gallery" data-km="រូបភាពគ្លីនិក" data-en="Gallery">រូបភាពគ្លីនិក</a>
+        <a href="#promo" data-km="ប្រូម៉ូសិន" data-en="Promotions">ប្រូម៉ូសិន</a>
+        <a href="https://www.facebook.com/search/top?q=Ratha%20Dental%20Clinic" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/search?q=Ratha%20Dental%20Clinic" target="_blank" rel="noopener">TikTok</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Booking Confirmation Modal -->
+  <div class="modal-backdrop" id="bookingModal" onclick="if(event.target===this) closeBookingModal()">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="font-size:1.18rem;font-weight:800;color:var(--primary);" data-km="✅ សារកក់ម៉ោងរួចរាល់!" data-en="✅ Booking Message Ready!">✅ សារកក់ម៉ោងរួចរាល់!</h3>
+        <button type="button" onclick="closeBookingModal()" style="border:none;background:none;font-size:1.3rem;cursor:pointer;color:var(--muted);">✕</button>
+      </div>
+      <p style="font-size:0.86rem;color:var(--muted);margin-top:4px;" data-km="ចុចប៊ូតុងខាងក្រោមដើម្បីផ្ញើសារចូល Telegram ឬ Copy សារទៅដាក់ក្នុង Bot៖" data-en="Click below to send your booking on Telegram or copy the message into our Bot:">ចុចប៊ូតុងខាងក្រោមដើម្បីផ្ញើសារចូល Telegram ឬ Copy សារទៅដាក់ក្នុង Bot៖</p>
+      <div class="modal-preview" id="bookingPreviewText"></div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <a id="tgShareLink" href="https://t.me/RathaDentalClinic_bot" target="_blank" rel="noopener" class="btn btn-telegram" style="width:100%;" data-km="✈️ ផ្ញើសារចូល Telegram ឥឡូវនេះ" data-en="✈️ Send on Telegram Now">✈️ ផ្ញើសារចូល Telegram ឥឡូវនេះ</a>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <button type="button" id="copyBookingBtn" class="btn btn-outline btn-sm" onclick="copyBookingMsg()" data-km="📋 Copy សារ" data-en="📋 Copy Text">📋 Copy សារ</button>
+          <a href="tel:089465168" class="btn btn-primary btn-sm" data-km="📞 តេផ្ទាល់ 089 465 168" data-en="📞 Call 089 465 168">📞 តេផ្ទាល់ 089 465 168</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Floating Quick Actions -->
   <div class="floating-bar">
@@ -875,19 +1221,40 @@
 
   <script>
     const CLINIC_SERVICES = [
-      'សម្អាត & ប៉ះធ្មេញ (Cleaning & Filling)',
-      'ពត់ធ្មេញ (Orthodontics / Braces)',
-      'ដាំបង្គោលធ្មេញ (Dental Implants)',
-      'ស្រោប Zirconia / E.max & ដោះដាក់',
-      'ព្យាបាលរន្ធឫស & វះកាត់ធ្មេញថ្គាមទាល់',
-      'ថត X-Ray ឌីជីថល & CBCT',
-      'ពិគ្រោះយោបល់សុខភាពមាត់ធ្មេញ (Free Consultation)'
+      { km: 'សម្អាត & ប៉ះធ្មេញ (Cleaning & Filling)', en: 'Teeth Cleaning & Fillings' },
+      { km: 'ពត់ធ្មេញ (Orthodontics / Braces)', en: 'Braces & Orthodontics' },
+      { km: 'ដាំបង្គោលធ្មេញ (Dental Implants)', en: 'Dental Implants' },
+      { km: 'ស្រោប Zirconia / E.max & ដោះដាក់', en: 'Zirconia / E.max Crowns & Dentures' },
+      { km: 'ព្យាបាលរន្ធឫស & វះកាត់ធ្មេញថ្គាមទាល់', en: 'Root Canal & Wisdom Tooth Surgery' },
+      { km: 'ថត X-Ray ឌីជីថល & CBCT', en: 'Digital X-Ray & 3D CBCT' },
+      { km: 'ពិគ្រោះយោបល់សុខភាពមាត់ធ្មេញ (ឥតគិតថ្លៃ)', en: 'Free Dental Consultation' }
+    ];
+
+    const TIME_SLOTS = [
+      { val: '09:00', km: '09:00 ព្រឹក (AM)', en: '09:00 AM' },
+      { val: '10:30', km: '10:30 ព្រឹក (AM)', en: '10:30 AM' },
+      { val: '14:00', km: '02:00 រសៀល (PM)', en: '02:00 PM' },
+      { val: '16:00', km: '04:00 ល្ងាច (PM)', en: '04:00 PM' },
+      { val: '18:00', km: '06:00 ល្ងាច (PM)', en: '06:00 PM' }
     ];
 
     let currentLang = 'km';
+    let lastBookingMessage = '';
 
     function escapeHtml(s) {
       return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function populateSelects() {
+      const sel = document.getElementById('bkService');
+      const prevIdx = sel.selectedIndex >= 0 ? sel.selectedIndex : 0;
+      sel.innerHTML = CLINIC_SERVICES.map((s, i) => `<option value="${i}">${escapeHtml(s[currentLang])}</option>`).join('');
+      sel.selectedIndex = prevIdx;
+
+      const tSel = document.getElementById('bkTime');
+      const prevT = tSel.selectedIndex >= 0 ? tSel.selectedIndex : 0;
+      tSel.innerHTML = TIME_SLOTS.map(t => `<option value="${t.val}">${escapeHtml(t[currentLang])}</option>`).join('');
+      tSel.selectedIndex = prevT;
     }
 
     function setSiteLang(lang) {
@@ -898,11 +1265,35 @@
       document.querySelectorAll('[data-km][data-en]').forEach(el => {
         el.innerHTML = el.getAttribute(currentLang === 'en' ? 'data-en' : 'data-km');
       });
+      document.querySelectorAll('[data-ph-km][data-ph-en]').forEach(el => {
+        el.placeholder = el.getAttribute(currentLang === 'en' ? 'data-ph-en' : 'data-ph-km');
+      });
+      populateSelects();
     }
 
-    function selectServiceToBook(serviceName) {
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const btn = document.getElementById('menuToggleBtn');
+      const open = drawer.classList.toggle('open');
+      btn.textContent = open ? '✕' : '☰';
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileDrawer').classList.remove('open');
+      document.getElementById('menuToggleBtn').textContent = '☰';
+    }
+
+    function filterGallery(cat, btn) {
+      document.querySelectorAll('.g-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('#galleryGrid .g-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    }
+
+    function selectServiceToBook(idx) {
       const sel = document.getElementById('bkService');
-      if (sel) sel.value = serviceName;
+      if (sel && idx >= 0 && idx < CLINIC_SERVICES.length) sel.selectedIndex = idx;
       document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -910,23 +1301,38 @@
       e.preventDefault();
       const name = document.getElementById('bkName').value.trim();
       const phone = document.getElementById('bkPhone').value.trim();
-      const srv = document.getElementById('bkService').value;
-      const dt = document.getElementById('bkDate').value || 'ថ្ងៃនេះ';
+      const srvIdx = document.getElementById('bkService').selectedIndex;
+      const srv = (CLINIC_SERVICES[srvIdx] || CLINIC_SERVICES[0])[currentLang];
+      const dt = document.getElementById('bkDate').value || (currentLang === 'en' ? 'Today' : 'ថ្ងៃនេះ');
       const tm = document.getElementById('bkTime').value;
-      const msg = `📅 កក់ម៉ោងណាត់ជួប (Website)
-👤 ឈ្មោះ៖ ${name}
-📞 ទូរស័ព្ទ៖ ${phone}
-🦷 សេវា៖ ${srv}
-📆 ថ្ងៃ៖ ${dt} ម៉ោង ${tm}`;
-      try { navigator.clipboard.writeText(msg); } catch (err) {}
-      window.open('https://t.me/RathaDentalClinic_bot', '_blank', 'noopener');
+
+      lastBookingMessage = currentLang === 'en'
+        ? `📅 Appointment Request (Website)\n👤 Name: ${name}\n📞 Phone: ${phone}\n🦷 Service: ${srv}\n📆 Date: ${dt} at ${tm}`
+        : `📅 កក់ម៉ោងណាត់ជួប (Website)\n👤 ឈ្មោះ៖ ${name}\n📞 ទូរស័ព្ទ៖ ${phone}\n🦷 សេវា៖ ${srv}\n📆 ថ្ងៃ៖ ${dt} ម៉ោង ${tm}`;
+
+      document.getElementById('bookingPreviewText').textContent = lastBookingMessage;
+      document.getElementById('tgShareLink').href = 'https://t.me/share/url?url=' + encodeURIComponent('https://t.me/RathaDentalClinic_bot') + '&text=' + encodeURIComponent(lastBookingMessage);
+      try { navigator.clipboard.writeText(lastBookingMessage); } catch (err) {}
+      document.getElementById('bookingModal').classList.add('open');
+    }
+
+    function copyBookingMsg() {
+      const btn = document.getElementById('copyBookingBtn');
+      try { navigator.clipboard.writeText(lastBookingMessage); } catch (err) {}
+      btn.textContent = currentLang === 'en' ? '✅ Copied!' : '✅ បាន Copy ហើយ!';
+      setTimeout(() => {
+        btn.textContent = currentLang === 'en' ? '📋 Copy Text' : '📋 Copy សារ';
+      }, 2200);
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.remove('open');
     }
 
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('yr').textContent = new Date().getFullYear();
       document.getElementById('bkDate').value = new Date().toISOString().slice(0, 10);
-      const sel = document.getElementById('bkService');
-      sel.innerHTML = CLINIC_SERVICES.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
+      populateSelects();
     });
   </script>
 </body>
